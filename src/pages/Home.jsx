@@ -1,8 +1,10 @@
+import Profile from "../components/Profile";
+
 const Home = () => {
   return (
-    <div className="h-30 bg-pink-300 flex justify-center items-center">
-      <p className="text-3xl font-bold text-white">Home</p>
-    </div>
+    <section className="h-screen p-4 bg-blue-200">
+      <Profile />
+    </section>
   );
 };
 
